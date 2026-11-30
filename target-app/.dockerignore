@@ -1,0 +1,29 @@
+
+# Git repository
+.git/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Maven build output
+target/
+
+# Uploaded user files
+uploads/
+
+# Application logs
+logs/
+*.log
+
+# IDE configuration
+.idea/
+.vscode/
+.settings/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.pid
