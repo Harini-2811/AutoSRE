@@ -1,0 +1,37 @@
+{
+  "incident_id": "INC-DEMO-009",
+  "application": "Campus PMS",
+  "detected_at": "2026-11-27T04:19:31.773000+00:00",
+  "logs": "2026-11-07T05:35:12.675Z ERROR 1 --- [Campus-PMS] [nio-8080-exec-3] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Exception during pool initialization.\n\njava.sql.SQLException: Access denied for user 'root'@'172.24.0.4' (using password: YES)\n\tat com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]\n\tat com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]\n\tat com.mysql.cj.jdbc.ConnectionImpl.createNewIO(ConnectionImpl.java:815) ~[mysql-connector-j-8.3.0.jar!/:8.3.0]\n\tat com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:359) ~[HikariCP-5.0.1.jar!/:na]\n\tat com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:554) ~[HikariCP-5.0.1.jar!/:na]\n2026-11-07T05:35:12.675Z WARN 1 --- [Campus-PMS] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 1045, SQLState: 28000\n2026-11-07T05:35:12.675Z ERROR 1 --- [Campus-PMS] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : Access denied for user 'root'@'172.24.0.4' (using password: YES)",
+  "metrics": {
+    "memory_percent": 33.7,
+    "cpu_samples": [
+      18.3,
+      30.4,
+      17.1,
+      40.5,
+      20.6,
+      11.5,
+      3.3,
+      1.4,
+      25.1,
+      26.7
+    ],
+    "sample_interval_seconds": 5,
+    "cpu_percent": 26.7,
+    "response_time_ms": 267
+  },
+  "app_container": {
+    "status": "running",
+    "health": "none"
+  },
+  "db_container": {
+    "status": "running",
+    "health": "healthy"
+  },
+  "recent_deployment": "v1.0.3",
+  "failure_type": "UNKNOWN",
+  "endpoint": null,
+  "http_status": 302,
+  "_source": "generated from templates (see training/generate_dataset.py)"
+}

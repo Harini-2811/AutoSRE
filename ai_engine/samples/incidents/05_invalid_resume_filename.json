@@ -1,0 +1,35 @@
+{
+  "incident_id": "INC-DEMO-005",
+  "application": "Campus PMS",
+  "detected_at": "2026-11-10T15:39:45.733000+00:00",
+  "logs": "2026-11-06T09:42:36.025Z ERROR 1 --- [Campus-PMS] [nio-8080-exec-5] c.p.controller.StudentProfileController  : Resume upload failed\njava.lang.IllegalArgumentException: Only PDF files are allowed (.pdf).\n\tat com.placement.service.FileStorageService.storeResume(FileStorageService.java:44) ~[!/:0.0.1-SNAPSHOT]\n\tat com.placement.controller.StudentProfileController.updateProfile(StudentProfileController.java:100) ~[!/:0.0.1-SNAPSHOT]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n2026-11-06T09:39:01.025Z  WARN 1 --- [Campus-PMS] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default.\n2026-11-06T09:40:46.025Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms",
+  "metrics": {
+    "memory_percent": 30.3,
+    "cpu_samples": [
+      20.5,
+      12.9,
+      39.2,
+      34.3,
+      7.6,
+      19.3,
+      12.9,
+      10.1,
+      34.5
+    ],
+    "sample_interval_seconds": 5,
+    "cpu_percent": 34.5,
+    "response_time_ms": 75
+  },
+  "app_container": {
+    "status": "running",
+    "health": "healthy"
+  },
+  "db_container": {
+    "status": "running",
+    "health": "none"
+  },
+  "endpoint": "/student/profile",
+  "http_status": 302,
+  "failure_type": "APP_EXCEPTION",
+  "_source": "generated from templates (see training/generate_dataset.py)"
+}

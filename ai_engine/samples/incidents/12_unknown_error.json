@@ -1,0 +1,40 @@
+{
+  "incident_id": "INC-DEMO-012",
+  "application": "Campus PMS",
+  "detected_at": "2026-11-03T18:36:08.051000+00:00",
+  "logs": "2026-11-24T13:44:53.492Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-7] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms\n2026-11-24T13:44:01.492Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-7] c.p.service.NotificationService          : Notification sent to student id=45\n2026-11-24T13:47:08.492Z  WARN 1 --- [Campus-PMS] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default.\n2026-11-24T13:48:46.492Z ERROR 1 --- [Campus-PMS] [nio-8080-exec-7] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalStateException: Notification recipient has no user account] with root cause\n\njava.lang.IllegalStateException: Notification recipient has no user account\n\tat com.placement.service.NotificationService.notifyStudent(NotificationService.java:48) ~[!/:0.0.1-SNAPSHOT]\n\tat com.placement.controller.CompanyDashboardController.updateStatus(CompanyDashboardController.java:131) ~[!/:0.0.1-SNAPSHOT]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n\tat java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]\n\tat org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.6.jar!/:6.1.6]\n\tat org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:716) ~[spring-aop-6.1.6.jar!/:6.1.6]\n\tat com.placement.controller.StudentJobController$$SpringCGLIB$$0.browseJobs(<generated>) ~[!/:0.0.1-SNAPSHOT]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]\n2026-11-24T13:44:10.492Z  INFO 1 --- [Campus-PMS] [   scheduling-1] c.placement.service.JobExpiryScheduler   : Job expiry check completed. Closed 0 jobs.\n2026-11-24T13:48:46.492Z ERROR 1 --- [Campus-PMS] [nio-8080-exec-7] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: java.lang.IllegalStateException: Notification recipient has no user account] with root cause\n\njava.lang.IllegalStateException: Notification recipient has no user account\n\tat com.placement.service.NotificationService.notifyStudent(NotificationService.java:48) ~[!/:0.0.1-SNAPSHOT]\n\tat com.placement.controller.CompanyDashboardController.updateStatus(CompanyDashboardController.java:131) ~[!/:0.0.1-SNAPSHOT]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(Unknown Source) ~[na:na]\n\tat java.base/java.lang.reflect.Method.invoke(Unknown Source) ~[na:na]\n\tat org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354) ~[spring-aop-6.1.6.jar!/:6.1.6]\n\tat org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:716) ~[spring-aop-6.1.6.jar!/:6.1.6]\n\tat com.placement.controller.StudentJobController$$SpringCGLIB$$0.browseJobs(<generated>) ~[!/:0.0.1-SNAPSHOT]\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]",
+  "metrics": {
+    "memory_percent": 27.5,
+    "cpu_samples": [
+      7.5,
+      43.3,
+      4.1,
+      8.8,
+      27.0,
+      30.5,
+      11.0,
+      5.8,
+      40.1,
+      11.5,
+      27.0,
+      28.1,
+      19.2,
+      26.5
+    ],
+    "sample_interval_seconds": 15,
+    "cpu_percent": 26.5,
+    "response_time_ms": 134
+  },
+  "app_container": {
+    "status": "running",
+    "health": "healthy"
+  },
+  "db_container": {
+    "status": "running",
+    "health": "healthy"
+  },
+  "endpoint": "/company/applicants/12/status",
+  "http_status": 500,
+  "failure_type": "HTTP_500",
+  "_source": "generated from templates (see training/generate_dataset.py)"
+}

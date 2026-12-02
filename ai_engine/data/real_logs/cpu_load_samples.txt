@@ -1,0 +1,17 @@
+# docker stats CPUPerc (per-core, 8 host cores), MemPerc, then /login status + latency, 4s apart
+199.20% 4.36%
+200 131ms
+193.94% 4.37%
+200 115ms
+195.79% 4.37%
+200 104ms
+196.58% 4.37%
+200 106ms
+196.51% 4.37%
+200 116ms
+197.15% 4.38%
+200 173ms
+198.42% 4.38%
+200 137ms
+198.70% 4.38%
+200 117ms

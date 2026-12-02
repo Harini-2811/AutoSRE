@@ -1,0 +1,35 @@
+{
+  "incident_id": "INC-DEMO-008",
+  "application": "Campus PMS",
+  "detected_at": "2026-11-24T14:13:11.835000+00:00",
+  "logs": "2026-11-01T13:20:17.696Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-9] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms\n2026-11-01T13:20:03.696Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-6] c.p.controller.StudentJobController      : Rendering job list page\n2026-11-01T13:22:32.696Z  WARN 1 --- [Campus-PMS] [nio-8080-exec-3] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/favicon.ico' (previous null). Performing MatchableHandlerMappings check.\n2026-11-01T13:21:02.696Z  WARN 1 --- [Campus-PMS] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default.\n2026-11-01T13:20:01.696Z  INFO 1 --- [Campus-PMS] [nio-8080-exec-2] c.p.config.CustomAuthenticationSuccessHandler : Login successful for role ROLE_STUDENT",
+  "metrics": {
+    "cpu_samples": [
+      10.9,
+      46.2,
+      33.3,
+      47.2,
+      95.3,
+      90.0,
+      93.2,
+      90.2,
+      99.3,
+      53.0
+    ],
+    "sample_interval_seconds": 15,
+    "cpu_percent": 53.0,
+    "memory_percent": 50.6,
+    "response_time_ms": 99
+  },
+  "app_container": {
+    "status": "running",
+    "health": "none"
+  },
+  "db_container": {
+    "status": "running",
+    "health": "none"
+  },
+  "failure_type": "UNKNOWN",
+  "endpoint": null,
+  "_source": "generated from templates (see training/generate_dataset.py)"
+}
